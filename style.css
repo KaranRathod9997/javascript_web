@@ -1,0 +1,114 @@
+
+/* Google Font */
+:root {
+  --primary: #6c63ff;         
+  --primary-600: #5a53ea;
+  --bg: #f8fafc;               
+  --text: #1f2937;              
+  --muted: #6b7280;             
+  --accent: #ffd6e7;            
+  --accent-2: #d1fae5;         
+  --radius: 1.25rem;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+.section-padding { padding: 90px 0; }
+
+.section-title {
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+/* ===================== NAVBAR ===================== */
+.navbar-brand {
+  font-size: 1.25rem;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  font-weight: 500;
+  transition: opacity .2s ease, color .2s ease;
+}
+.nav-link:hover { color: var(--primary); }
+.nav-link.active { color: var(--primary) !important; }
+
+
+.hero {
+  min-height: 85vh;
+  background: linear-gradient(180deg, rgba(248,250,252,0.3) 0%, rgba(248,250,252,0.8) 100%),
+              url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+  padding-top: 120px; /* account for fixed navbar */
+}
+
+.hero .btn {
+  padding-left: 1.25rem; padding-right: 1.25rem;
+}
+
+
+.bullet {
+  display: inline-block;
+  width: 10px; height: 10px;
+  background: var(--primary);
+  border-radius: 999px;
+}
+
+/* ===================== CARDS ===================== */
+.service-card {
+  border-radius: var(--radius);
+  transition: transform .25s ease, box-shadow .25s ease;
+  background: #fff;
+}
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(0,0,0,.08);
+}
+.icon-wrap .icon {
+  font-size: 1.85rem;
+}
+
+/* ===================== PORTFOLIO ===================== */
+.portfolio-item img {
+  transition: transform .35s ease, filter .35s ease;
+}
+.portfolio-item:hover img {
+  transform: scale(1.03);
+  filter: saturate(1.05);
+}
+
+/* ===================== CONTACT ===================== */
+.card { border-radius: var(--radius); }
+
+/* ===================== FOOTER ===================== */
+footer {
+  position: relative;
+  z-index: 10;
+}
+.back-to-top {
+  border-radius: 999px;
+}
+
+/* ===================== ANIMATIONS ===================== */
+.fade-item {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity .6s ease, transform .6s ease;
+}
+.fade-item.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.delay-1 { transition-delay: .1s; }
+.delay-2 { transition-delay: .2s; }
+
+/* Responsive */
+@media (max-width: 991.98px) {
+  .hero { min-height: 70vh; }
+}

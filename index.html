@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clean & Modern Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  >
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80" tabindex="0">
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">KR.</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <header id="home" class="hero d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <h1 class="display-5 fw-bold fade-item">Clean, Minimal & Modern</h1>
+          <p class="lead mt-3 fade-item delay-1">
+            I build responsive, fast, and aesthetic websites using HTML, CSS, Bootstrap, and JavaScript.
+          </p>
+          <div class="mt-4 fade-item delay-2">
+            <a href="#portfolio" class="btn btn-primary btn-lg me-2">View Work</a>
+            <a href="#contact" class="btn btn-outline-primary btn-lg">Hire Me</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="section-padding bg-light">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-md-6 fade-item">
+          <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=1200&auto=format&fit=crop" class="img-fluid rounded-4 shadow-sm" alt="About me">
+        </div>
+        <div class="col-md-6 fade-item delay-1">
+          <h2 class="section-title">About Me</h2>
+          <p class="text-muted">
+            I'm a frontend-focused web developer who turns ideas into smooth, pixel-perfect web experiences.
+            I care about clean code, performance, and delightful micro‑interactions.
+          </p>
+          <ul class="list-unstyled mt-3">
+            <li class="d-flex align-items-center mb-2"><span class="bullet me-2"></span> Responsive-first approach</li>
+            <li class="d-flex align-items-center mb-2"><span class="bullet me-2"></span> Accessible & semantic HTML</li>
+            <li class="d-flex align-items-center"><span class="bullet me-2"></span> Modern UI patterns with Bootstrap</li>
+          </ul>
+          <a href="#services" class="btn btn-primary mt-3">What I Do</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section id="services" class="section-padding">
+    <div class="container">
+      <h2 class="section-title text-center mb-5">Services</h2>
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-md-6 col-lg-4 fade-item">
+          <div class="service-card card h-100 p-2 border-0 shadow-sm">
+            <div class="card-body">
+              <div class="icon-wrap mb-3">
+                <span class="icon">🌐</span>
+              </div>
+              <h5 class="card-title">Responsive Websites</h5>
+              <p class="card-text text-muted">Mobile‑first layouts with Bootstrap grids, optimized for all devices.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="col-md-6 col-lg-4 fade-item delay-1">
+          <div class="service-card card h-100 p-2 border-0 shadow-sm">
+            <div class="card-body">
+              <div class="icon-wrap mb-3">
+                <span class="icon">⚡</span>
+              </div>
+              <h5 class="card-title">Performance</h5>
+              <p class="card-text text-muted">Clean, lean code and best practices for fast load times.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="col-md-6 col-lg-4 fade-item delay-2">
+          <div class="service-card card h-100 p-2 border-0 shadow-sm">
+            <div class="card-body">
+              <div class="icon-wrap mb-3">
+                <span class="icon">🎨</span>
+              </div>
+              <h5 class="card-title">UI/UX Polish</h5>
+              <p class="card-text text-muted">Aesthetic color palettes, crisp typography, and hover micro‑interactions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PORTFOLIO ===================== -->
+  <section id="portfolio" class="section-padding bg-light">
+    <div class="container">
+      <h2 class="section-title text-center mb-5">Portfolio</h2>
+      <div class="row g-4">
+        <!-- Portfolio Item -->
+        <div class="col-6 col-md-4 fade-item">
+          <a href="#" class="portfolio-item d-block" data-img="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" data-title="Dashboard UI">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop" class="img-fluid rounded-4 shadow-sm" alt="Project 1">
+          </a>
+        </div>
+        <div class="col-6 col-md-4 fade-item delay-1">
+          <a href="#" class="portfolio-item d-block" data-img="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=1200&auto=format&fit=crop" data-title="Team Collaboration">
+            <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=800&auto=format&fit=crop" class="img-fluid rounded-4 shadow-sm" alt="Project 2">
+          </a>
+        </div>
+        <div class="col-6 col-md-4 fade-item delay-2">
+          <a href="#" class="portfolio-item d-block" data-img="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop" data-title="Code Quality">
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=800&auto=format&fit=crop" class="img-fluid rounded-4 shadow-sm" alt="Project 3">
+          </a>
+        </div>
+        <div class="col-6 col-md-4 fade-item">
+          <a href="#" class="portfolio-item d-block" data-img="https://images.pexels.com/photos/3792581/pexels-photo-3792581.jpeg?cs=srgb&dl=pexels-bertellifotografia-3792581.jpg&fm=jpg" data-title="E‑commerce">
+            <img src="https://images.pexels.com/photos/3792581/pexels-photo-3792581.jpeg?cs=srgb&dl=pexels-bertellifotografia-3792581.jpg&fm=jpg" class="img-fluid rounded-4 shadow-sm" alt="Project 4">
+          </a>
+        </div>
+        <div class="col-6 col-md-4 fade-item delay-1">
+          <a href="#" class="portfolio-item d-block" data-img="https://images.unsplash.com/photo-1493612276216-ee3925520721?q=80&w=1200&auto=format&fit=crop" data-title="Landing Page">
+            <img src="https://images.unsplash.com/photo-1493612276216-ee3925520721?q=80&w=800&auto=format&fit=crop" class="img-fluid rounded-4 shadow-sm" alt="Project 5">
+          </a>
+        </div>
+        <div class="col-6 col-md-4 fade-item delay-2">
+          <a href="#" class="portfolio-item d-block" data-img="https://images.unsplash.com/photo-1547658719-da2b51169166?q=80&w=1200&auto=format&fit=crop" data-title="Portfolio Grid">
+            <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?q=80&w=800&auto=format&fit=crop" class="img-fluid rounded-4 shadow-sm" alt="Project 6">
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal for Portfolio -->
+  <div class="modal fade" id="portfolioModal" tabindex="-1" aria-labelledby="portfolioModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="portfolioModalLabel">Project</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img id="portfolioModalImg" src="" alt="Project preview" class="img-fluid rounded-3">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" class="section-padding">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 fade-item">
+          <h2 class="section-title text-center mb-4">Contact</h2>
+
+          <!-- Success/Fail Alerts -->
+          <div id="formAlert" class="alert d-none" role="alert"></div>
+
+          <div class="card border-0 shadow-sm rounded-4">
+            <div class="card-body p-4 p-md-5">
+              <form id="contactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" class="form-control" id="name" placeholder="Your name" required>
+                    <div class="invalid-feedback">Please enter your name (2+ chars).</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+                    <div class="invalid-feedback">Please enter a valid email.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea class="form-control" id="message" rows="5" placeholder="What's up?" required></textarea>
+                    <div class="invalid-feedback">Message should be at least 10 characters.</div>
+                  </div>
+                </div>
+                <div class="text-end mt-4">
+                  <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="py-4 border-top bg-white">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center">
+      <p class="mb-2 mb-sm-0 small text-muted">© <span id="year"></span> KR Studio. All rights reserved.</p>
+      <a href="#home" id="backToTop" class="btn btn-outline-primary btn-sm back-to-top">↑ Back to top</a>
+    </div>
+  </footer>
+
+  <!-- jQuery (for smooth scroll & modal content handling) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  
+  <!-- Bootstrap Bundle JS -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
